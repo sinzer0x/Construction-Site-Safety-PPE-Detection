@@ -1,0 +1,204 @@
+{
+  "latency_and_system": {
+    "decode_ms": {
+      "median": 1.753,
+      "p95": 5.592,
+      "mean": 2.31
+    },
+    "preprocess_ms": {
+      "median": 2.475,
+      "p95": 2.933,
+      "mean": 2.518
+    },
+    "inference_ms": {
+      "median": 9.444,
+      "p95": 11.661,
+      "mean": 9.741
+    },
+    "postprocess_ms": {
+      "median": 7.669,
+      "p95": 16.436,
+      "mean": 9.477
+    },
+    "total_ms": {
+      "median": 21.624,
+      "p95": 34.088,
+      "mean": 24.046
+    },
+    "throughput_fps_median": 46.2,
+    "device": "NVIDIA GeForce RTX 4060 Ti",
+    "peak_vram_mb": 91.4
+  },
+  "error_analysis": {
+    "gallery_counts": {
+      "1_high_conf_fp": 5,
+      "2_missed_critical": 5,
+      "3_low_iou_matches": 5,
+      "4_class_confusion": 5,
+      "5_small_or_occluded": 5,
+      "6_suspected_label_errors": 5
+    },
+    "false_alarms_violation_total": 190,
+    "false_alarms_per_100_frames": 45.89,
+    "examples_log": [
+      {
+        "category": "3_low_iou_matches",
+        "image": "-1429-_png_jpg.rf.78a7894e86c79d018d80fa86f4d000f8.jpg",
+        "notes": "Низкий IoU=0.56 для NO-Mask"
+      },
+      {
+        "category": "2_missed_critical",
+        "image": "-1989-_png_jpg.rf.8cb3d6087bb86d08e693b4250fbf96e3.jpg",
+        "notes": "Низкий IoU=0.64 для Person; Низкий IoU=0.56 для NO-Mask; Низкий IoU=0.54 для NO-Safety Vest"
+      },
+      {
+        "category": "5_small_or_occluded",
+        "image": "-1989-_png_jpg.rf.8cb3d6087bb86d08e693b4250fbf96e3.jpg",
+        "notes": "Низкий IoU=0.64 для Person; Низкий IoU=0.56 для NO-Mask; Низкий IoU=0.54 для NO-Safety Vest"
+      },
+      {
+        "category": "3_low_iou_matches",
+        "image": "-1989-_png_jpg.rf.8cb3d6087bb86d08e693b4250fbf96e3.jpg",
+        "notes": "Низкий IoU=0.64 для Person; Низкий IoU=0.56 для NO-Mask; Низкий IoU=0.54 для NO-Safety Vest"
+      },
+      {
+        "category": "2_missed_critical",
+        "image": "-2297-_png_jpg.rf.1d5b556861b3c2f1b54baa569a52cb1c.jpg",
+        "notes": "Пропуск малого объекта GT Safety Vest (площадь 0.02%); Пропуск критичного класса GT Hardhat; Пропуск малого объекта GT Hardhat (площадь 0.00%)"
+      },
+      {
+        "category": "5_small_or_occluded",
+        "image": "-2297-_png_jpg.rf.1d5b556861b3c2f1b54baa569a52cb1c.jpg",
+        "notes": "Пропуск малого объекта GT Safety Vest (площадь 0.02%); Пропуск критичного класса GT Hardhat; Пропуск малого объекта GT Hardhat (площадь 0.00%)"
+      },
+      {
+        "category": "5_small_or_occluded",
+        "image": "-2297-_png_jpg.rf.202d3429d297ae78245d5fce0f84a81b.jpg",
+        "notes": "Низкий IoU=0.65 для Safety Cone; Низкий IoU=0.64 для Safety Cone; Низкий IoU=0.64 для Safety Cone"
+      },
+      {
+        "category": "3_low_iou_matches",
+        "image": "-2297-_png_jpg.rf.202d3429d297ae78245d5fce0f84a81b.jpg",
+        "notes": "Низкий IoU=0.65 для Safety Cone; Низкий IoU=0.64 для Safety Cone; Низкий IoU=0.64 для Safety Cone"
+      },
+      {
+        "category": "2_missed_critical",
+        "image": "-2297-_png_jpg.rf.9fff3740d864fbec9cda50d783ad805e.jpg",
+        "notes": "Низкий IoU=0.52 для NO-Safety Vest; Низкий IoU=0.62 для Hardhat; Путаница: предсказано Safety Vest вместо GT NO-Safety Vest (conf=0.29)"
+      },
+      {
+        "category": "5_small_or_occluded",
+        "image": "-2297-_png_jpg.rf.9fff3740d864fbec9cda50d783ad805e.jpg",
+        "notes": "Низкий IoU=0.52 для NO-Safety Vest; Низкий IoU=0.62 для Hardhat; Путаница: предсказано Safety Vest вместо GT NO-Safety Vest (conf=0.29)"
+      },
+      {
+        "category": "4_class_confusion",
+        "image": "-2297-_png_jpg.rf.9fff3740d864fbec9cda50d783ad805e.jpg",
+        "notes": "Низкий IoU=0.52 для NO-Safety Vest; Низкий IoU=0.62 для Hardhat; Путаница: предсказано Safety Vest вместо GT NO-Safety Vest (conf=0.29)"
+      },
+      {
+        "category": "3_low_iou_matches",
+        "image": "-2297-_png_jpg.rf.9fff3740d864fbec9cda50d783ad805e.jpg",
+        "notes": "Низкий IoU=0.52 для NO-Safety Vest; Низкий IoU=0.62 для Hardhat; Путаница: предсказано Safety Vest вместо GT NO-Safety Vest (conf=0.29)"
+      },
+      {
+        "category": "2_missed_critical",
+        "image": "-2297-_png_jpg.rf.c11b54951365d9db2ce38e43da5a2482.jpg",
+        "notes": "Пропуск малого объекта GT Person (площадь 0.40%); Пропуск критичного класса GT NO-Safety Vest; Пропуск малого объекта GT NO-Safety Vest (площадь 0.10%)"
+      },
+      {
+        "category": "5_small_or_occluded",
+        "image": "-2297-_png_jpg.rf.c11b54951365d9db2ce38e43da5a2482.jpg",
+        "notes": "Пропуск малого объекта GT Person (площадь 0.40%); Пропуск критичного класса GT NO-Safety Vest; Пропуск малого объекта GT NO-Safety Vest (площадь 0.10%)"
+      },
+      {
+        "category": "2_missed_critical",
+        "image": "-2297-_png_jpg.rf.feeef4f36bc6dfc96b77a1f7f686fb6c.jpg",
+        "notes": "Низкий IoU=0.52 для Hardhat; Путаница: предсказано NO-Hardhat вместо GT Hardhat (conf=0.43); Низкий IoU=0.61 для Hardhat"
+      },
+      {
+        "category": "4_class_confusion",
+        "image": "-2297-_png_jpg.rf.feeef4f36bc6dfc96b77a1f7f686fb6c.jpg",
+        "notes": "Низкий IoU=0.52 для Hardhat; Путаница: предсказано NO-Hardhat вместо GT Hardhat (conf=0.43); Низкий IoU=0.61 для Hardhat"
+      },
+      {
+        "category": "3_low_iou_matches",
+        "image": "-2297-_png_jpg.rf.feeef4f36bc6dfc96b77a1f7f686fb6c.jpg",
+        "notes": "Низкий IoU=0.52 для Hardhat; Путаница: предсказано NO-Hardhat вместо GT Hardhat (conf=0.43); Низкий IoU=0.61 для Hardhat"
+      },
+      {
+        "category": "1_high_conf_fp",
+        "image": "-3766-_png_jpg.rf.81ead992d4b8047ec7beb28b7532cf0a.jpg",
+        "notes": "Низкий IoU=0.62 для NO-Hardhat; Низкий IoU=0.57 для Person; Низкий IoU=0.56 для Person"
+      },
+      {
+        "category": "1_high_conf_fp",
+        "image": "002458_jpg.rf.2d87971bcbefb5465fabce9ab5ec5967.jpg",
+        "notes": "Ложное срабатывание FP: Person (0.65); Пропуск критичного класса GT NO-Safety Vest; Пропуск критичного класса GT NO-Safety Vest"
+      },
+      {
+        "category": "6_suspected_label_errors",
+        "image": "002458_jpg.rf.5920dd0b127455ba3892de5ce09611e2.jpg",
+        "notes": "Уверенная детекция NO-Safety Vest (0.82) без рамки в GT; Пропуск критичного класса GT NO-Safety Vest; Пропуск малого объекта GT vehicle (площадь 0.03%)"
+      },
+      {
+        "category": "1_high_conf_fp",
+        "image": "002551_jpg.rf.ce4b9f934161faa72c80dc6898d37b2d.jpg",
+        "notes": "Ложное срабатывание FP: Person (0.66); Низкий IoU=0.63 для Person; Низкий IoU=0.64 для NO-Safety Vest"
+      },
+      {
+        "category": "4_class_confusion",
+        "image": "005180_jpg.rf.77e5bbc190a7bde710749bae284e6fff.jpg",
+        "notes": "Путаница: предсказано NO-Safety Vest вместо GT Safety Vest (conf=0.26); Пропуск критичного класса GT Hardhat; Пропуск критичного класса GT NO-Mask"
+      },
+      {
+        "category": "6_suspected_label_errors",
+        "image": "005239_jpg.rf.b30f66b565561c64979bb7869ab4a970.jpg",
+        "notes": "Уверенная детекция machinery (0.80) без рамки в GT; Пропуск критичного класса GT Hardhat"
+      },
+      {
+        "category": "1_high_conf_fp",
+        "image": "006012_jpg.rf.140391c68102321f02973bd473f607da.jpg",
+        "notes": "Ложное срабатывание FP: Person (0.61); Пропуск критичного класса GT NO-Mask; Пропуск малого объекта GT NO-Mask (площадь 0.04%)"
+      },
+      {
+        "category": "6_suspected_label_errors",
+        "image": "006012_jpg.rf.57e2757e014f88ed990284daa18faed6.jpg",
+        "notes": "Уверенная детекция machinery (0.81) без рамки в GT; Пропуск критичного класса GT NO-Mask; Пропуск малого объекта GT NO-Mask (площадь 0.13%)"
+      },
+      {
+        "category": "6_suspected_label_errors",
+        "image": "006118_jpg.rf.3bb10bffe280d9846dec2c95585a3658.jpg",
+        "notes": "Уверенная детекция Person (0.94) без рамки в GT; Уверенная детекция NO-Safety Vest (0.76) без рамки в GT"
+      },
+      {
+        "category": "4_class_confusion",
+        "image": "01261_jpg.rf.965dff8087002c174bf37951f02806a1.jpg",
+        "notes": "Путаница: предсказано NO-Safety Vest вместо GT Safety Vest (conf=0.49); Пропуск критичного класса GT NO-Hardhat; Пропуск критичного класса GT NO-Safety Vest"
+      },
+      {
+        "category": "1_high_conf_fp",
+        "image": "01261_jpg.rf.a2f9b65be201cebad78a1c25a855b0f2.jpg",
+        "notes": "Уверенная детекция Safety Vest (0.87) без рамки в GT; Ложное срабатывание FP: Hardhat (0.65)"
+      },
+      {
+        "category": "6_suspected_label_errors",
+        "image": "01261_jpg.rf.a2f9b65be201cebad78a1c25a855b0f2.jpg",
+        "notes": "Уверенная детекция Safety Vest (0.87) без рамки в GT; Ложное срабатывание FP: Hardhat (0.65)"
+      },
+      {
+        "category": "4_class_confusion",
+        "image": "01261_jpg.rf.ee044d42291843f1358960c4d8c1d466.jpg",
+        "notes": "Путаница: предсказано Hardhat вместо GT NO-Hardhat (conf=0.84); Низкий IoU=0.54 для NO-Mask; Путаница: предсказано Safety Vest вместо GT NO-Safety Vest (conf=0.42)"
+      }
+    ]
+  },
+  "copied_plots": [
+    "confusion_matrix.png",
+    "confusion_matrix_normalized.png",
+    "BoxPR_curve.png",
+    "BoxF1_curve.png",
+    "BoxP_curve.png",
+    "BoxR_curve.png"
+  ]
+}
