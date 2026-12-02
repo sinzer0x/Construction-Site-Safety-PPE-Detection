@@ -1,0 +1,19 @@
+{
+  "onnx_providers_active": [
+    "CPUExecutionProvider"
+  ],
+  "pytorch_latency_ms": {
+    "median": 13.338,
+    "p95": 16.989
+  },
+  "onnx_latency_ms": {
+    "median": 68.328,
+    "p95": 71.584
+  },
+  "numerical_discrepancy": {
+    "raw_tensor_max_abs_diff": 2.936157,
+    "raw_tensor_mean_abs_diff": 0.004453,
+    "post_nms_mean_iou": 0.999517,
+    "post_nms_max_conf_diff": 0.002597
+  }
+}

@@ -1,0 +1,9 @@
+experiment: E2_hypothesis_imgsz960
+model: models/yolov8n.pt
+data: configs/ppe.yaml
+epochs: 50
+imgsz: 960
+batch: 16
+seed: 42
+deterministic: true
+changed_factor: imgsz (640 -> 960)

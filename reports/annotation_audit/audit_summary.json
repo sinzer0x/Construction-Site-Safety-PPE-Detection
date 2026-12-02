@@ -1,0 +1,53 @@
+{
+  "pool_stats": {
+    "total_checked_pool": 1963,
+    "empty_labels": 18,
+    "tiny_boxes_lt_0_5pct": 10002,
+    "high_overlap_pairs_iou_gt_0_7": 538,
+    "border_clipped_boxes": 11533
+  },
+  "random_30_samples": [
+    "youtube-18_jpg.rf.0e8406438fb943d30b283fd375756634.jpg",
+    "additional_tests-Nomask-wearing_mp4-35_jpg.rf.20bdea6ebef0f4d4cdcd9a9c829eecbd.jpg",
+    "005139_jpg.rf.b51d392a15c3ca4943cfe750427ceb97.jpg",
+    "youtube-362_jpg.rf.ff5eaedf860709baf22efbed1c407ca6.jpg",
+    "construction-5-_mp4-96_jpg.rf.b34b00ccea66baa05cf4aa1db72c338b.jpg",
+    "construction-4-_mp4-185_jpg.rf.26277f4a69505170ed97b9da60fb22fc.jpg",
+    "construction-3-_mp4-122_jpg.rf.0cd1654e69130f2f2b2b5adb08c879f0.jpg",
+    "autox4_mp4-42_jpg.rf.b46d66b710aa73867b319e1c40104df9.jpg",
+    "youtube-360_jpg.rf.d8f4e53b70e15b71532d3e43a4dc948c.jpg",
+    "616_jpg.rf.cf72efbe3dbc4a777ba5bf192ad4bc33.jpg",
+    "youtube-235_jpg.rf.4b25a9ac4d779e264f91b96f950f61e1.jpg",
+    "youtube-362_jpg.rf.def70d3c298a3444fa7c6c64e5cacddf.jpg",
+    "youtube-64_jpg.rf.d1ef98ecec242ae069270ff89347d925.jpg",
+    "MariusConePic60_png_jpg.rf.327ac75b6e428a917d61ca056e4be99a.jpg",
+    "2_jpg.rf.81cecacca0143515726201efb42fe5b6.jpg",
+    "ppe_1212_jpg.rf.3fb3352674da0bad368f663c349f98c3.jpg",
+    "image_721_jpg.rf.6a8f6d3cde1115ffb9a796d78ba2b4fe.jpg",
+    "005773_jpg.rf.f74645690452329b76e09a3fe0a26735.jpg",
+    "005773_jpg.rf.6fd082a2f449bb3d41d8c0180cb6f6df.jpg",
+    "4c43875bc97cdaece84ac6ce555235f1_jpg.rf.8f711c6b8a5d905cd6c0011a1a37e71b.jpg",
+    "construction-260-_jpg.rf.b8584809048dd6843855f0f8c5b0a7a9.jpg",
+    "construction-3-_mp4-67_jpg.rf.0c47d8b4097c133fc9320c56d5838ede.jpg",
+    "IMG_4921-2_mp4-40_jpg.rf.ed65cd53f5ac4d4f278c4cf9359d0b79.jpg",
+    "Screenshot_20210830-123141_Instagram_jpg.rf.b67fad686e2627a75caef191e13072e4.jpg",
+    "005139_jpg.rf.e8403525bf33f19710d4adb5344256a9.jpg",
+    "Movie-on-10-31-22-at-10_08-AM_mov-27_jpg.rf.388af137d979efeec7eb6bac90f3728b.jpg",
+    "construction-2-_mp4-12_jpg.rf.0f1cfcc2d1a6b29de5100c53d1ffc4b8.jpg",
+    "youtube-29_jpg.rf.0298ab1201345e2fe8afd06c0c7ca2c9.jpg",
+    "youtube-197_jpg.rf.de7698fa188d148fa8c31e572450db8a.jpg",
+    "youtube-266_jpg.rf.94c0d2c8c89f261c57fc1b1997e60f0a.jpg"
+  ],
+  "small_occluded_10_samples": [
+    "youtube-44_jpg.rf.1d571bccfb30ef3f7ad8d2b53dcb64e0.jpg",
+    "Movie-on-10-31-22-at-10_08-AM_mov-14_jpg.rf.77fd7a99151657fe274f08f9506927d9.jpg",
+    "construction-816-_jpg.rf.8dc9e2198fc86bd12a488c34fc4fa02e.jpg",
+    "REVZGCBIJNQPMIIXOKDCQA3GJI_jpg.rf.12108ff6f8823fb661f2e8bb18b573cf.jpg",
+    "youtube-554_jpg.rf.6a371cf2476f48ed6ab0209f0a0b252d.jpg",
+    "image_475_jpg.rf.fe0fbe9d9078e375daa15d81a6eb20ab.jpg",
+    "-1680-_png_jpg.rf.19e88a5022427045071da3f267825d67.jpg",
+    "class1_253_jpg.rf.6f354ca9b3b40523fcd3c44e935ad835.jpg",
+    "Movie-on-10-31-22-at-10_08-AM_mov-15_jpg.rf.1d604f33faa22ae8a795623c6b37ae3e.jpg",
+    "IMG_3094_mp4-45_jpg.rf.9acc24b88ff1809064a0f6506e2fbfd6.jpg"
+  ]
+}
